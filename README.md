@@ -1,4 +1,4 @@
-# Got Command Pattern
+# Git Command Pattern
 
 ## NB: "git command --option arguments" (this can vary from one cmd to another)
 
